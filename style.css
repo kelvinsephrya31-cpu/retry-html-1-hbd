@@ -1,0 +1,13 @@
+body{
+  background-color:lightgreen;
+  color:lightred;
+  fount-family:sans-serif;
+  text-align: center;
+}
+h1{
+  color: orange;
+  text-align: center;
+}
+a{
+  color : skyblue;
+}
